@@ -1,3 +1,27 @@
-Troubleshooting steps:
+## Timed out while trying to connect to Unreal Engine.
+![image](https://user-images.githubusercontent.com/20663273/192947655-8aa1d4fb-b81d-4033-9203-d5f4fcff5f67.png)
 
-1. 
+Are you seeing this message when trying to run a vs code command?   
+Here are some steps to hopefully help you resolve the issue:
+
+<br>
+
+- Make sure the Unreal Engine plugin _"Python Editor Script Plugin"_ is enabled:  
+_(You must restart the engine after enabling the plugin)_
+
+    ![EnablePlugin](https://user-images.githubusercontent.com/20663273/192950316-5c3a225b-7cb5-44fd-949a-df0a9bf6f043.png)
+
+<br>
+
+- Make sure the project setting _"Enable Remote Execution?"_ is ticked:  
+
+    ![EnableRemoteExecution](https://user-images.githubusercontent.com/20663273/192951714-401edd8b-4b61-463c-818a-e1f5225081c4.png)
+
+<br>
+
+- Open up the VS Code settings for the _"Unreal Engine Python"_ extension, and make sure the following settings match with the Python project settings in Unreal:  
+
+  - "Multicast Group Endpoint" _(`ue-python.remote.multicastGroupEndpoint`)_
+  - "Multicast Bind Address" _(`ue-python.remote.multicastBindAdress`)_
+
+  ![MatchingSettings](https://user-images.githubusercontent.com/20663273/192955315-3bb3c14c-6bc6-4e16-98ff-a044ef42a398.png)
