@@ -1,10 +1,7 @@
 ## Timed out while trying to connect to Unreal Engine.
 ![image](https://user-images.githubusercontent.com/20663273/192947655-8aa1d4fb-b81d-4033-9203-d5f4fcff5f67.png)
 
-Are you seeing this message when trying to run a vs code command?   
-Here are some steps to hopefully help you resolve the issue:
-
-<br>
+### Troubleshooting steps:
 
 - Make sure the Unreal Engine plugin _"Python Editor Script Plugin"_ is enabled:  
 _(You must restart the engine after enabling the plugin)_
