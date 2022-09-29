@@ -13,7 +13,7 @@ _(You must restart the engine after enabling the plugin)_
 
 <br>
 
-- Make sure the project setting _"Enable Remote Execution?"_ is ticked:  
+- Make sure the Unreal Engine project setting _"Enable Remote Execution?"_ is ticked:  
 
     ![EnableRemoteExecution](https://user-images.githubusercontent.com/20663273/192951714-401edd8b-4b61-463c-818a-e1f5225081c4.png)
 
