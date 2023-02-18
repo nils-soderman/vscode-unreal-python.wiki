@@ -1,7 +1,7 @@
 # What does Developer Mode entail?
 When Developer Mode is enabled in Unreal Engine:
 * Every time the editor is started a python stub file will be automatically generated at _'\<PROJECT\>/Intermediate/PythonStub/unreal.py'_. This stub file can then be used for code-completion in VS Code.
-* With Developer mode enabled extra warnings e.g. usage of deprecated functions will be printed to the output log.
+* With developer mode enabled extra warnings e.g. usage of deprecated functions will be printed to the output log.
 
 # Enable Developer Mode for a single user
 
