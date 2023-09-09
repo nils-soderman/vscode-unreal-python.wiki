@@ -24,3 +24,7 @@ _(You must restart the engine after enabling this setting)_
   - "Multicast Bind Address" _(`ue-python.remote.multicastBindAdress`)_
 
   [![MatchingSettings](https://user-images.githubusercontent.com/20663273/192955315-3bb3c14c-6bc6-4e16-98ff-a044ef42a398.png)](https://user-images.githubusercontent.com/20663273/192955315-3bb3c14c-6bc6-4e16-98ff-a044ef42a398.png)
+
+<br>
+
+- In the VS Code settings for the extension, make sure `ue-python.remote.timeout` has a high enough value for Unreal Engine to have the chance to respond. Note that the timeout is in milliseconds _(1000 = 1 second)_. Default value is 3000 _(3 seconds)_ which should be enough.
