@@ -27,4 +27,8 @@ _(You might need to restart the engine after enabling this setting)_
 
 <br>
 
+- The "Multicast Group Endpoint" port `6766` might be unavailable, try to change it to e.g. `6767` or `6768` _(or any other port number)_. This must be changed both in Unreal Engine & VS Code settings _(see screenshot above)_.
+
+<br>
+
 - In the VS Code settings for the extension, make sure `ue-python.remote.timeout` has a high enough value for Unreal Engine to have the chance to respond. Note that the timeout is in milliseconds _(1000 = 1 second)_. Default value is 3000 _(3 seconds)_ which should be enough.
