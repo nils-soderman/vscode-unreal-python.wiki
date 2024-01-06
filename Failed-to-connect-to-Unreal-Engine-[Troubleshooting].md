@@ -4,7 +4,6 @@
 ### Troubleshooting steps:
 
 - Make sure the Unreal Engine plugin _"Python Editor Script Plugin"_ is enabled:  
-_(You might need to restart the engine after enabling the plugin)_
 
   [![EnablePlugin](https://user-images.githubusercontent.com/20663273/192950316-5c3a225b-7cb5-44fd-949a-df0a9bf6f043.png)](https://user-images.githubusercontent.com/20663273/192950316-5c3a225b-7cb5-44fd-949a-df0a9bf6f043.png)
     
@@ -12,7 +11,6 @@ _(You might need to restart the engine after enabling the plugin)_
 <br>
 
 - Make sure the Unreal Engine project setting _"Enable Remote Execution?"_ is ticked:  
-_(You might need to restart the engine after enabling this setting)_
 
   [![EnableRemoteExecution](https://user-images.githubusercontent.com/20663273/192951714-401edd8b-4b61-463c-818a-e1f5225081c4.png)](https://user-images.githubusercontent.com/20663273/192951714-401edd8b-4b61-463c-818a-e1f5225081c4.png)
 
