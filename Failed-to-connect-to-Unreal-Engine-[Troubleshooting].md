@@ -19,7 +19,7 @@
 - Open up the VS Code settings for the _"Unreal Engine Python"_ extension, and make sure the following settings match with the Python project settings in Unreal:  
 
   - "Multicast Group Endpoint" _(`ue-python.remote.multicastGroupEndpoint`)_
-  - "Multicast Bind Address" _(`ue-python.remote.multicastBindAdress`)_
+  - "Multicast Bind Address" _(`ue-python.remote.multicastBindAddress`)_
 
   [![MatchingSettings](https://user-images.githubusercontent.com/20663273/192955315-3bb3c14c-6bc6-4e16-98ff-a044ef42a398.png)](https://user-images.githubusercontent.com/20663273/192955315-3bb3c14c-6bc6-4e16-98ff-a044ef42a398.png)
 
